@@ -1,16 +1,81 @@
-# React + Vite
+# 📝 Todo App – React
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Uma aplicação simples e funcional de **lista de tarefas (Todo List)** desenvolvida com **React + Vite**, focada em praticar conceitos fundamentais do front-end moderno.
 
-Currently, two official plugins are available:
+Projeto ideal para portfólio **júnior**, com código organizado, componentes reutilizáveis e estado centralizado.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## 🚀 Funcionalidades
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- ✅ Adicionar novas tarefas  
+- 🔁 Marcar tarefas como concluídas ou reabrir  
+- 🗑️ Excluir tarefas  
+- 📭 Mensagem quando não há tarefas cadastradas  
+- 🎨 Interface simples e limpa  
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🧠 Conceitos praticados
+
+- Componentização com React
+- Uso de Hooks (`useState` e Hook customizado)
+- Props e fluxo de dados
+- Organização de pastas
+- Eventos e manipulação de estado
+- Estilização com CSS puro
+- Boas práticas para projetos pequenos
+
+---
+
+## 🛠️ Tecnologias utilizadas
+
+- React
+- Vite
+- JavaScript (ES6+)
+- CSS
+- Git & GitHub
+
+---
+
+## 📂 Estrutura do projeto
+
+```bash
+src/
+ ├── components/
+ │   ├── TaskForm.jsx
+ │   ├── TaskItem.jsx
+ │   └── TaskList.jsx
+ ├── hooks/
+ │   └── useTasks.js
+ ├── styles/
+ │   └── app.css
+ ├── App.jsx
+ └── main.jsx
+
+▶️ Como rodar o projeto localmente
+
+# Clone o repositório
+git clone https://github.com/GustavoOliveira1998/todo-app-react.git
+
+# Entre na pasta
+cd todo-app-react
+
+# Instale as dependências
+npm install
+
+# Rode o projeto
+npm run dev
+
+A aplicação estará disponível em: 
+
+http://localhost:5173
+
+
+🎯 Objetivo do projeto
+Este projeto foi desenvolvido com o objetivo de praticar React na prática, consolidando fundamentos essenciais para aplicações front-end e composição de portfólio.
+
+👤 Autor
+
+Desenvolvido por Gustavo Oliveira
+🔗 GitHub: https://github.com/GustavoOliveira1998
